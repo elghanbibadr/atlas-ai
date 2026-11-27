@@ -1,0 +1,29 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html { scroll-behavior: smooth; scroll-padding-top: 5rem; }
+  body { @apply bg-white font-sans text-navy-900 antialiased; }
+  :focus-visible { @apply outline-2 outline-offset-2 outline-sky-500; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+}
+
+/* Markdown inside assistant answers */
+.md > * + * { margin-top: 0.75rem; }
+.md ul { list-style: disc; padding-left: 1.25rem; }
+.md ol { list-style: decimal; padding-left: 1.25rem; }
+.md li + li { margin-top: 0.25rem; }
+.md a { color: #1B4678; text-decoration: underline; text-underline-offset: 2px; }
+.md strong { font-weight: 650; }
+.md h1, .md h2, .md h3 { font-weight: 650; }
+.md code { background: #EEF2F8; border-radius: 4px; padding: 0.1rem 0.3rem; font-size: 0.875em; }
+.md pre { background: #0B2447; color: #E6EEFA; border-radius: 8px; padding: 0.75rem 1rem; overflow-x: auto; }
+.md pre code { background: transparent; padding: 0; }
+.md table { display: block; overflow-x: auto; font-size: 0.875rem; }
+.md th, .md td { border: 1px solid #DCE4F0; padding: 0.35rem 0.6rem; }
+.md th { background: #F3F7FD; }
