@@ -21,7 +21,7 @@ export default function Footer() {
           <Link href="/signup" className="hover:text-navy-900">Sign up</Link>
         </nav>
       </div>
-      <p className="border-t border-sky-100 py-5 text-center text-xs text-navy-700/70">&copy; 2026 Atlas AI</p>
+      <p className="border-t border-sky-100 py-5 text-center text-xs text-navy-700/70">&copy; 2026 askora AI</p>
     </footer>
   );
 }

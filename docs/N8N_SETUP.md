@@ -1,4 +1,4 @@
-# n8n setup for Atlas AI
+# n8n setup for askora AI
 
 Your current workflows keep working. Build these **two new workflows** next to them (duplicate yours as a starting point).
 The app never sends a user ID from the browser: the Next.js server reads it from the verified Supabase session and passes
@@ -16,7 +16,7 @@ The app never sends a user ID from the browser: the Next.js server reads it from
 
 URL goes in `N8N_INGESTION_URL` (use the **Production** URL; activate the workflow).
 
-1. **Webhook**: POST, path `atlas-ingest`, Header Auth, *Respond: Immediately*.
+1. **Webhook**: POST, path `askora-ingest`, Header Auth, *Respond: Immediately*.
    Under Options set **Binary Property** to `file`. The app sends form fields `document_id`, `user_id`, `file_name`,
    `callback_url` plus the PDF as `file`.
 2. **Supabase Vector Store** (Insert Documents): table `documents_gemini`, query function `match_documents_gemini` (as today).
@@ -47,7 +47,7 @@ Local n8n in Docker must reach your app for the callback: set `APP_URL=http://ho
 URL goes in `N8N_CHAT_URL`. The Supabase Vector Store node cannot filter on a list of document IDs, so retrieval uses
 `match_documents_scoped` from migration 0002, which always filters by `user_id` **and** `document_id`.
 
-1. **Webhook**: POST, path `atlas-chat`, Header Auth, *Respond: Using 'Respond to Webhook' Node*.
+1. **Webhook**: POST, path `askora-chat`, Header Auth, *Respond: Using 'Respond to Webhook' Node*.
    Body: `action`, `sessionId`, `chatInput`, `userId`, `documentIds` (array).
 2. **HTTP Request "Embed question"**: POST `https://generativelanguage.googleapis.com/v1beta/models/gemini-embedding-001:embedContent`,
    header `x-goog-api-key: <your Gemini key>`, JSON body
@@ -73,7 +73,7 @@ for (const r of rows) {
 return [{ json: { chatInput: body.chatInput, sessionId: body.sessionId, context, sources, hasContext: rows.length > 0 } }];
 ```
 5. **AI Agent** with Google Gemini 2.5 Flash. Prompt (User Message): `{{ $json.chatInput }}`. System message:
-   > You are Atlas AI. Answer ONLY from the CONTEXT below, which comes from the user's selected documents. If the answer is not in the CONTEXT, say you could not find it in the selected documents. Never invent facts, page numbers or sources. Use Markdown.
+   > You are askora AI. Answer ONLY from the CONTEXT below, which comes from the user's selected documents. If the answer is not in the CONTEXT, say you could not find it in the selected documents. Never invent facts, page numbers or sources. Use Markdown.
    > CONTEXT: {{ $json.context }}
    Memory: **Simple Memory**, Session ID type *Define below*: `{{ $('Build context').first().json.sessionId }}`.
 6. **Respond to Webhook** (JSON):

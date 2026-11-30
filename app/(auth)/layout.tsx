@@ -9,7 +9,7 @@ export default function AuthLayout({ children }: { children: React.ReactNode }) 
           <p className="max-w-sm font-serif text-4xl leading-tight">Your documents. Your knowledge. One conversation.</p>
           <p className="mt-4 max-w-sm text-sky-200">Upload PDFs, ask questions, and get answers backed by your own sources.</p>
         </div>
-        <p className="text-xs text-sky-200/70">&copy; 2026 Atlas AI</p>
+        <p className="text-xs text-sky-200/70">&copy; 2026 askora AI</p>
       </aside>
       <main className="flex flex-col px-4 py-6 sm:px-10">
         <div className="lg:hidden"><Logo /></div>

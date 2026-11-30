@@ -1,4 +1,4 @@
--- Atlas AI core schema. Safe to run once on a fresh or existing project (does not touch documents_gemini).
+-- askora AI core schema. Safe to run once on a fresh or existing project (does not touch documents_gemini).
 create extension if not exists pgcrypto;
 
 create table if not exists public.profiles (

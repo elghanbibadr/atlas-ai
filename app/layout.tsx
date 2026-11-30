@@ -6,7 +6,7 @@ const sans = Hanken_Grotesk({ subsets: ["latin"], variable: "--font-sans" });
 const serif = Newsreader({ subsets: ["latin"], variable: "--font-serif", style: ["normal", "italic"] });
 
 export const metadata: Metadata = {
-  title: "Atlas AI: Your documents. Your knowledge. One conversation.",
+  title: "Askora AI: Your documents. Your knowledge. One conversation.",
   description: "Upload your PDFs and turn your documents into an intelligent knowledge assistant, with answers backed by your sources.",
 };
 export const viewport: Viewport = { width: "device-width", initialScale: 1, themeColor: "#0B2447" };

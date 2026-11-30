@@ -4,7 +4,7 @@ const FAQ = [
   { q: "Which file types can I upload?", a: "PDF only for now. Scanned PDFs without a text layer can't be read yet." },
   { q: "Are my documents private?", a: "Your documents and conversations belong to your account. Other users can't search or open them." },
   { q: "Can I trust the answers?", a: "Answers are generated from passages found in your documents, with sources shown when available. Like any AI, it can make mistakes, so confirm important details in the original document." },
-  { q: "What if my document doesn't contain the answer?", a: "Atlas AI is designed to say that the information isn't in your documents rather than make something up." },
+  { q: "What if my document doesn't contain the answer?", a: "askora AI is designed to say that the information isn't in your documents rather than make something up." },
   { q: "Can I ask about several documents at once?", a: "Yes. Choose one document, a few, or all of your ready documents for each conversation." },
   { q: "Can I delete a document?", a: "Yes. Deleting a document removes the file and its indexed content from your library." },
 ];

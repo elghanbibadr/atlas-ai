@@ -1,6 +1,6 @@
 const BENEFITS = [
   { title: "Find it in seconds", text: "Skip the scrolling and the Ctrl+F. Ask in plain language and get to the passage that matters." },
-  { title: "Grounded in your files", text: "Answers are built from your documents. If the answer isn't in them, Atlas AI should say so instead of guessing." },
+  { title: "Grounded in your files", text: "Answers are built from your documents. If the answer isn't in them, askora AI should say so instead of guessing." },
   { title: "See across documents", text: "Compare policies, versions or papers in one question instead of opening each file." },
 ];
 

@@ -11,7 +11,7 @@ import { Label } from "@/components/ui/label";
 import { validateAuth, type AuthErrors, type AuthField, type AuthMode } from "@/lib/validation/auth";
 
 const COPY: Record<AuthMode, { title: string; subtitle: string; cta: string }> = {
-  login: { title: "Welcome back", subtitle: "Log in to your Atlas AI workspace.", cta: "Log in" },
+  login: { title: "Welcome back", subtitle: "Log in to your askora AI workspace.", cta: "Log in" },
   signup: { title: "Create your account", subtitle: "Start chatting with your documents.", cta: "Create account" },
   forgot: { title: "Reset your password", subtitle: "Enter your email and we'll send you a reset link.", cta: "Send reset link" },
   reset: { title: "Choose a new password", subtitle: "Use at least 8 characters with a letter and a number.", cta: "Update password" },
@@ -120,7 +120,7 @@ export default function AuthForm({ mode }: { mode: AuthMode }) {
       </form>
 
       <p className="mt-6 text-sm text-navy-700">
-        {mode === "login" && <>New to Atlas AI? <Link href="/signup" className="font-semibold text-navy-900 underline underline-offset-2">Create an account</Link></>}
+        {mode === "login" && <>New to askora AI? <Link href="/signup" className="font-semibold text-navy-900 underline underline-offset-2">Create an account</Link></>}
         {mode === "signup" && <>Already have an account? <Link href="/login" className="font-semibold text-navy-900 underline underline-offset-2">Log in</Link></>}
         {(mode === "forgot" || mode === "reset") && <Link href="/login" className="font-semibold text-navy-900 underline underline-offset-2">Back to log in</Link>}
       </p>

@@ -16,10 +16,10 @@ export function LogoMark({ className }: { className?: string }) {
 
 export function Logo({ inverse = false, className }: { inverse?: boolean; className?: string }) {
   return (
-    <Link href="/" className={cn("inline-flex items-center gap-2.5", className)} aria-label="Atlas AI home">
+    <Link href="/" className={cn("inline-flex items-center gap-2.5", className)} aria-label="askora AI home">
       <LogoMark />
       <span className={cn("font-serif text-2xl font-medium leading-none tracking-tight", inverse ? "text-white" : "text-navy-900")}>
-        Atlas AI
+        askora AI
       </span>
     </Link>
   );

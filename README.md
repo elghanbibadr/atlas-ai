@@ -1,4 +1,4 @@
-# Atlas AI
+# askora AI
 
 Multi-user PDF chat: Next.js + Supabase (auth, database, storage) + your n8n RAG workflows (Gemini).
 

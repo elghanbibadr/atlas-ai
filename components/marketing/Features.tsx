@@ -1,7 +1,7 @@
 import { FileUp, Files, Quote, MessagesSquare, ShieldCheck, History } from "lucide-react";
 
 const FEATURES = [
-  { icon: FileUp, title: "Upload your PDFs", text: "Drag in one file or many. Atlas AI tells you when each document is ready to chat with." },
+  { icon: FileUp, title: "Upload your PDFs", text: "Drag in one file or many. askora AI tells you when each document is ready to chat with." },
   { icon: Files, title: "Ask across documents", text: "Chat with a single PDF, a selection, or your whole library, and compare what each one says." },
   { icon: Quote, title: "Answers with sources", text: "Every answer points back to the document it came from, with page numbers when they are available." },
   { icon: MessagesSquare, title: "Follow-up questions", text: "Keep digging. Each conversation remembers what you already asked." },

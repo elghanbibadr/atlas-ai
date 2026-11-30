@@ -12,7 +12,7 @@ export default function ProductPreview() {
     reduce ? {} : { initial: { opacity: 0, y: 6 }, animate: { opacity: 1, y: 0 }, transition: { delay: 0.35 + i * 0.35, duration: 0.4 } };
 
   return (
-    <figure className="relative" aria-label="Illustration of the Atlas AI chat with a cited answer">
+    <figure className="relative" aria-label="Illustration of the askora AI chat with a cited answer">
       <div className="overflow-hidden rounded-2xl border border-sky-200 bg-white shadow-[0_24px_60px_-24px_rgba(11,36,71,0.35)]">
         <div className="flex items-center gap-2 border-b border-sky-100 bg-paper px-4 py-2.5 text-xs text-navy-700">
           <FileText className="h-4 w-4" aria-hidden /> Lease-agreement.pdf
